@@ -549,25 +549,53 @@ button {
   background-position: center;
   position: relative;
   overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .project-thumbnail::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.1), rgba(248, 250, 252, 0.3));
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.15), rgba(248, 250, 252, 0.4));
+  z-index: 1;
 }
 
+/* Project 1: Code Editor / Web Development */
 .project-thumb-1 {
-  background-image: linear-gradient(135deg, #7b5cff, #0ea5e9);
+  background-image: 
+    linear-gradient(135deg, rgba(99, 102, 241, 0.8), rgba(139, 92, 246, 0.8)),
+    url('https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=300&fit=crop&auto=format');
+  background-blend-mode: overlay;
 }
 
+.project-thumb-1::before {
+  display: none;
+}
+
+/* Project 2: Design System / Portfolio */
 .project-thumb-2 {
-  background-image: linear-gradient(135deg, #f97316, #ec4899);
+  background-image: 
+    linear-gradient(135deg, rgba(249, 115, 22, 0.8), rgba(236, 72, 153, 0.8)),
+    url('https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=300&fit=crop&auto=format');
+  background-blend-mode: overlay;
 }
 
+.project-thumb-2::before {
+  display: none;
+}
+
+/* Project 3: Dashboard / Data Visualization */
 .project-thumb-3 {
-  background-image: linear-gradient(135deg, #22c55e, #14b8a6);
+  background-image: 
+    linear-gradient(135deg, rgba(34, 197, 94, 0.8), rgba(20, 184, 166, 0.8)),
+    url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop&auto=format');
+  background-blend-mode: overlay;
+}
+
+.project-thumb-3::before {
+  display: none;
 }
 
 .project-content {
