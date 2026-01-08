@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | 김금석</title>
+    <meta
+      name="description"
+      content="개발자 포트폴리오 - 프로젝트, 기술 스택, 그리고 연락처 정보를 한 곳에서 확인하세요."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="logo">
+          <span class="logo-mark">V</span>
+          <span class="logo-text">모자맨 포트폴리오</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="메뉴 열기/닫기">
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+        </button>
+
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <p class="hero-kicker">PORTFOLIO · DEVELOPER</p>
+            <h1 id="hero-title" class="hero-title">
+              안녕하세요,<br />
+              <span class="accent">김금석</span> 입니다.
+            </h1>
+            <p class="hero-subtitle">
+              모던한 UI와 사용자 경험을 좋아하는 웹 프론트엔드 개발자입니다. <br />
+              깔끔한 코드와 디테일한 인터랙션으로 가치를 전달합니다.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn primary">프로젝트 보기</a>
+              <a href="#contact" class="btn ghost">함께 일해요</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-image">
+              <div class="hero-image-gradient"></div>
+              <div class="hero-image-inner">
+                <span class="badge">Open to Work</span>
+                <div class="code-window">
+                  <div class="code-header">
+                    <span class="code-dot"></span>
+                    <span class="code-dot"></span>
+                    <span class="code-dot"></span>
+                    <span class="code-title">portfolio.js</span>
+                  </div>
+                  <div class="code-content">
+                    <div class="code-line"><span class="code-keyword">const</span> <span class="code-variable">developer</span> = {</div>
+                    <div class="code-line">  <span class="code-property">name</span>: <span class="code-string">'김금석'</span>,</div>
+                    <div class="code-line">  <span class="code-property">role</span>: <span class="code-string">'Front-end'</span>,</div>
+                    <div class="code-line code-line-skills">  <span class="code-property">skills</span>: [<span class="code-string">'java'</span>, <span class="code-string">'python'</span>, <span class="code-string">'c'</span>, <span class="code-string">'sql'</span>, <span class="code-string">'web'</span>]</div>
+                    <div class="code-line">};</div>
+                  </div>
+                </div>
+                <div class="hero-avatar"></div>
+                <p class="hero-role">Front-end Developer</p>
+                <p class="hero-stack">HTML · CSS · JavaScript</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="section" id="about">
+        <div class="container">
+          <header class="section-header">
+            <p class="section-kicker">ABOUT</p>
+            <h2 class="section-title">저는 이런 개발자입니다</h2>
+            <p class="section-description">
+              사용자 입장에서 생각하며, 작은 디테일까지 신경 쓰는 개발자를 지향합니다.
+              비즈니스 목표와 사용자 경험을 모두 만족시키는 제품을 만드는 것이 목표입니다.
+            </p>
+          </header>
+
+          <div class="about-grid">
+            <div class="about-card">
+              <h3>사용자 경험 중심</h3>
+              <p>
+                정보 구조, 가독성, 인터랙션을 고려해 레이아웃을 구성하고,
+                다양한 디바이스에서 일관된 경험을 제공하는 반응형 UI를 만듭니다.
+              </p>
+            </div>
+            <div class="about-card">
+              <h3>클린 코드</h3>
+              <p>
+                재사용성 높은 컴포넌트와 명확한 네이밍, 일관된 코드 스타일을 지향합니다.
+                유지보수와 확장이 쉬운 구조를 설계합니다.
+              </p>
+            </div>
+            <div class="about-card">
+              <h3>커뮤니케이션</h3>
+              <p>
+                기획·디자인·개발이 유기적으로 협업할 수 있도록, 명확한 문서화와
+                피드백을 중시합니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="section section-alt" id="projects">
+        <div class="container">
+          <header class="section-header">
+            <p class="section-kicker">PROJECTS</p>
+            <h2 class="section-title">최근 작업한 프로젝트</h2>
+            <p class="section-description">
+              개인 프로젝트와 사이드 프로젝트 중, 제가 특별히 애정을 갖고 있는 작업들입니다.
+            </p>
+          </header>
+
+          <div class="projects-grid">
+            <!-- Project Card 1 -->
+            <article class="project-card">
+              <div class="project-thumbnail project-thumb-1"></div>
+              <div class="project-content">
+                <h3 class="project-title">Modern Landing Page</h3>
+                <p class="project-meta">Responsive Web · UI/UX · Front-end</p>
+                <p class="project-description">
+                  미니멀한 레이아웃과 인터랙션을 적용한 랜딩 페이지입니다.
+                  스크롤 애니메이션과 반응형 그리드를 바닐라 JS와 CSS로 구현했습니다.
+                </p>
+                <ul class="pill-list">
+                  <li class="pill">HTML5</li>
+                  <li class="pill">CSS Grid/Flex</li>
+                  <li class="pill">Intersection Observer</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Project Card 2 -->
+            <article class="project-card">
+              <div class="project-thumbnail project-thumb-2"></div>
+              <div class="project-content">
+                <h3 class="project-title">Portfolio Template</h3>
+                <p class="project-meta">Design System · Component-based</p>
+                <p class="project-description">
+                  재사용 가능한 카드, 버튼, 섹션 컴포넌트로 구성된 포트폴리오 템플릿입니다.
+                  컬러 및 타이포 스케일을 시스템화했습니다.
+                </p>
+                <ul class="pill-list">
+                  <li class="pill">Design System</li>
+                  <li class="pill">Responsive</li>
+                  <li class="pill">Accessibility</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Project Card 3 -->
+            <article class="project-card">
+              <div class="project-thumbnail project-thumb-3"></div>
+              <div class="project-content">
+                <h3 class="project-title">Interactive Dashboard</h3>
+                <p class="project-meta">Data Visualization · UI Components</p>
+                <p class="project-description">
+                  간단한 차트와 상태 카드로 구성된 대시보드 UI입니다.
+                  애니메이션과 필터링 등 인터랙션에 초점을 맞췄습니다.
+                </p>
+                <ul class="pill-list">
+                  <li class="pill">JavaScript</li>
+                  <li class="pill">CSS Animation</li>
+                  <li class="pill">Layout</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="section" id="contact">
+        <div class="container">
+          <header class="section-header">
+            <p class="section-kicker">CONTACT</p>
+            <h2 class="section-title">함께 이야기해요</h2>
+            <p class="section-description">
+              협업, 채용, 프리랜서 문의 등 어떤 제안이든 환영합니다. 아래 폼을 통해
+              메시지를 보내주세요.
+            </p>
+          </header>
+
+          <div class="contact-grid">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="name">이름</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="성함을 입력해주세요"
+                    required
+                  />
+                  <p class="field-error" data-for="name"></p>
+                </div>
+                <div class="form-field">
+                  <label for="email">이메일</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="example@email.com"
+                    required
+                  />
+                  <p class="field-error" data-for="email"></p>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="subject">제목</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="어떤 내용으로 연락 주시나요?"
+                  required
+                />
+                <p class="field-error" data-for="subject"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="message">메시지</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="자유롭게 메시지를 남겨주세요."
+                  required
+                ></textarea>
+                <p class="field-error" data-for="message"></p>
+              </div>
+
+              <button type="submit" class="btn primary full-width">
+                메시지 보내기
+              </button>
+
+              <p class="form-status" id="form-status" role="status"></p>
+            </form>
+
+            <aside class="contact-aside">
+              <h3>다른 채널</h3>
+              <p>
+                아래 채널로도 언제든지 연락 가능합니다. 실제 링크로 변경해서 사용하시면
+                됩니다.
+              </p>
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:youremail@example.com" class="contact-link"
+                    >youremail@example.com</a
+                  >
+                </li>
+                <li>
+                  <span class="contact-label">GitHub</span>
+                  <a href="#" class="contact-link">github.com/your-id</a>
+                </li>
+                <li>
+                  <span class="contact-label">LinkedIn</span>
+                  <a href="#" class="contact-link">linkedin.com/in/your-id</a>
+                </li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p class="footer-text">© <span id="year"></span> 김금석. All rights reserved.</p>
+        <a href="#top" class="back-to-top">맨 위로</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
